@@ -310,8 +310,29 @@ h1 {
 }
 
 .message.mine .bubble,
-.message.mine .voice-card {
-  background: linear-gradient(135deg, rgba(96, 165, 250, 0.32), rgba(167, 139, 250, 0.3));
+.message.mine .voice-card,
+.message.mine .attachment-media-link,
+.message.mine .attachment-pdf,
+.message.mine .attachment-file {
+  background:
+    linear-gradient(135deg, rgba(96, 165, 250, 0.26), rgba(167, 139, 250, 0.24)),
+    rgba(255, 255, 255, 0.08);
+  border-color: rgba(186, 230, 253, 0.22);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 12px 28px rgba(15, 23, 42, 0.18);
+  backdrop-filter: blur(14px);
+}
+
+.message.mine .bubble {
+  background:
+    linear-gradient(135deg, rgba(96, 165, 250, 0.26), rgba(167, 139, 250, 0.24)),
+    rgba(255, 255, 255, 0.08);
+  border-color: rgba(186, 230, 253, 0.22);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 12px 28px rgba(15, 23, 42, 0.18);
+  backdrop-filter: blur(14px);
 }
 
 .voice-card {
@@ -675,6 +696,7 @@ h1 {
 }
 
 .composer-row {
+  display: flex;
   align-items: end;
   gap: 12px;
 }
@@ -699,11 +721,10 @@ h1 {
 }
 
 .composer-actions {
-  width: 58px;
-  display: grid;
-  align-content: end;
-  justify-items: stretch;
+  display: flex;
+  align-items: end;
   gap: 8px;
+  flex: 0 0 auto;
 }
 
 .attachment-launcher {
@@ -730,6 +751,7 @@ h1 {
 
 .emoji-picker {
   position: relative;
+  display: flex;
 }
 
 .composer-send-button {
@@ -1023,7 +1045,6 @@ h1 {
   }
 
   .composer-actions {
-    width: 48px;
     gap: 6px;
   }
 
@@ -1037,6 +1058,10 @@ h1 {
 
   .composer-send-button {
     font-size: 1rem;
+  }
+
+  .composer-row {
+    align-items: stretch;
   }
 
   .emoji-popover {

@@ -839,13 +839,6 @@ export default function App() {
               >
                 <span aria-hidden="true">＋</span>
               </button>
-              <button
-                type="submit"
-                className="composer-send-button"
-                aria-label="Send message"
-              >
-                <span aria-hidden="true">➤</span>
-              </button>
               <div className="emoji-picker">
                 <button
                   ref={emojiButtonRef}
@@ -883,6 +876,13 @@ export default function App() {
                   </div>
                 ) : null}
               </div>
+              <button
+                type="submit"
+                className="composer-send-button"
+                aria-label="Send message"
+              >
+                <span aria-hidden="true">➤</span>
+              </button>
             </div>
           </div>
           <input ref={fileInputRef} type="file" className="hidden-file-input" onChange={handleAttachmentPick} />
